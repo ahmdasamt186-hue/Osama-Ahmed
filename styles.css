@@ -5,7 +5,7 @@ body {
   background: #f3f6f2;
   color: #17231f;
   font-family: Cairo, Tahoma, sans-serif;
-  padding-bottom: 84px;
+  padding-bottom: 150px;
 }
 main { max-width: 900px; margin: auto; padding: 14px; }
 
@@ -160,11 +160,11 @@ button { font: inherit; cursor: pointer; border: 0; border-radius: 10px; padding
 .detail-link { background: none; color: #15885a; padding: 0; text-decoration: underline; font-size: 11px; }
 
 .bottom-nav {
-  position: fixed; z-index: 20; bottom: 0; left: 0; right: 0;
+  position: fixed; z-index: 20; bottom: 58px; left: 8px; right: 8px;
   display: grid; grid-template-columns: repeat(6, 1fr);
-  background: #fff; border-top: 1px solid #dfe6df;
-  padding: 6px max(4px, env(safe-area-inset-right)) calc(6px + env(safe-area-inset-bottom)) max(4px, env(safe-area-inset-left));
-  box-shadow: 0 -5px 20px #10251f0d;
+  background: #fff; border: 1px solid #dfe6df; border-radius: 14px;
+  padding: 6px max(4px, env(safe-area-inset-right)) 6px max(4px, env(safe-area-inset-left));
+  box-shadow: 0 5px 20px #10251f1a;
   overflow-x: auto;
 }
 .bottom-nav button {
@@ -199,5 +199,5 @@ button { font: inherit; cursor: pointer; border: 0; border-radius: 10px; padding
   .stat b { font-size: 18px; }
 }
 @media (min-width: 800px) {
-  .bottom-nav { left: calc(50% - 450px); right: calc(50% - 450px); border-radius: 14px 14px 0 0; }
+  .bottom-nav { left: calc(50% - 450px); right: calc(50% - 450px); border-radius: 14px; }
 }
