@@ -3,7 +3,7 @@
 
   var style = document.createElement("style");
   style.textContent =
-    "#chatFab{position:fixed;bottom:86px;left:14px;z-index:60;background:#075E54;color:#fff;border:0;border-radius:999px;padding:12px 18px;font-size:15px;box-shadow:0 4px 14px rgba(0,0,0,.25)}" +
+    "#chatFab{position:fixed;bottom:14px;left:14px;z-index:60;background:#075E54;color:#fff;border:0;border-radius:999px;padding:12px 18px;font-size:15px;box-shadow:0 4px 14px rgba(0,0,0,.25)}" +
     "#chatFab .badge{background:#e53935;color:#fff;border-radius:999px;padding:1px 8px;font-size:12px;margin-inline-start:6px}" +
     "#pageChat{display:flex;flex-direction:column;height:calc(100dvh - 210px)}" +
     "#chatMessages{flex:1;overflow-y:auto;display:flex;flex-direction:column;gap:8px;padding:12px;background:#ECE5DD;border-radius:14px}" +
